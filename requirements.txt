@@ -1,9 +1,8 @@
-flask==3.0.0
-flask-cors==4.0.0
-tensorflow==2.20.0rc0
-pillow==10.4.0
-numpy==1.26.4
-opencv-python==4.10.0.84
-scikit-learn==1.5.0
-werkzeug==3.0.0
-gunicorn==23.0.0
+streamlit==1.39.0
+tensorflow
+pillow
+numpy
+opencv-python
+scikit-learn
+pandas
+plotly
